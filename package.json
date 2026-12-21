@@ -1,0 +1,12 @@
+{
+  "name": "haider",
+  "version": "1.0.0",
+  "private": true,
+  "main": "login.js",
+  "scripts": {
+    "start": "node login.js"
+  },
+  "dependencies": {
+    "cheerio": "^1.0.0"
+  }
+}
