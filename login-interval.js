@@ -3,7 +3,7 @@ const cheerio = require("cheerio");
 
 const LOGIN_URL = "https://sportx-dev.vercel.app/api/landing";
 
-const TEST_DURATION = 3 * 60 * 1000; // 3 minutes
+const TEST_DURATION = 4 * 60 * 1000; // 3 minutes
 const INTERVAL = 5 * 60 * 1000;     // 5 minutes
 
 const CONCURRENCY = 1000;
